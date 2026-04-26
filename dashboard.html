@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+<h2>Smart Task Manager</h2>
+
+<input type="text" id="taskTitle" placeholder="Enter Task">
+<input type="date" id="taskDate">
+
+<button onclick="addTask()">Add Task</button>
+<button onclick="logout()">Logout</button>
+
+<ul id="taskList"></ul>
+</div>
+
+<script type="module" src="js/task.js"></script>
+</body>
+</html>
